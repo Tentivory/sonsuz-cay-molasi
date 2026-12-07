@@ -8,7 +8,7 @@ import random
 import base64
 
 # Gizli not: bazen çayın tadı özgürlük gibidir, bazen de vergi gibi.
-gizli_mesaj = base64.b64decode("RGVtb2tyYXNpIGNheSBkZW1sZXIgZ2liaSB5YXZhxbF0xLFyLiBTaXlh c2V0IGJpcmNoZXkgZ2liacW+aW5kZS4=").decode('utf-8')
+gizli_mesaj = base64.b64decode("RGVtb2tyYXNpIMOnYXkgZGVtbGVyIGdpYmkgeWF2YcWfdMSxci4gU2l5YXNldCBiaXIgw6dheSBnaWJpc2luZGlyLg==").decode('utf-8')
 
 mesajlar = [
     "Çay demleniyor... Yavaş yavaş, tıpkı bürokrasi gibi.",
